@@ -1,0 +1,55 @@
+﻿# Build results
+bin/
+obj/
+out/
+publish/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / Visual Studio / VS Code
+.vs/
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Production.json
+
+# Secret / sensitive data
+appsettings.*.json
+secrets.json
+*.key
+*.pem
+
+# Entity Framework migrations (optional - depends on team policy)
+Migrations/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+
+# Dotnet tools
+.dotnet/
+
+# Publish output
+publish/
+wwwroot/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResults/
+coverage/
+
+# Crash dumps
+*.dmp

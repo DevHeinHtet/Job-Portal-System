@@ -1,0 +1,79 @@
+﻿using Microsoft.AspNetCore.Http;
+using JobPortalSystem.Application.Exceptions;
+using JobPortalSystem.Domain.Exceptions;
+using Newtonsoft.Json;
+
+namespace JobPortalSystem.Presentation.Middlewares
+{
+    public class ExceptionHandlingMiddleware
+    {
+        private readonly RequestDelegate _next;
+
+        public ExceptionHandlingMiddleware(RequestDelegate next)
+        {
+            _next = next;
+        }
+
+        public async Task InvokeAsync(HttpContext context)
+        {
+            try
+            {
+                await _next(context);
+            }
+            catch (Exception exception)
+            {
+                await HandleExceptionAsync(context, exception);
+            }
+        }
+
+        private async Task HandleExceptionAsync(HttpContext context, Exception exception)
+        {
+            context.Response.ContentType = "application/json";
+
+            var errorDetails = new
+            {
+                status = GetStatusCode(exception),
+                title = GetTitle(exception),
+                detail = exception.Message,
+                errors = GetErrors(exception)
+            };
+
+            context.Response.StatusCode = errorDetails.status;
+            await context.Response.WriteAsync(JsonConvert.SerializeObject(errorDetails));
+        }
+
+        private int GetStatusCode(Exception exception)
+        {
+            return exception switch
+            {
+                UnauthorizedException => StatusCodes.Status401Unauthorized,
+                NotFoundException => StatusCodes.Status404NotFound,
+                ValidationException => StatusCodes.Status400BadRequest,
+                _ => StatusCodes.Status500InternalServerError,
+            };
+        }
+
+        private string GetTitle(Exception exception)
+        {
+            return exception switch
+            {
+                UnauthorizedException unauthorizedException => unauthorizedException.Title,
+                NotFoundException notFoundException => notFoundException.Title,
+                ValidationException validationException => validationException.Title,
+                _ => "Server Failure",
+            };
+        }
+
+        private IReadOnlyDictionary<string, string[]> GetErrors(Exception exception)
+        {
+            IReadOnlyDictionary<string, string[]> errors = null;
+
+            if (exception is ValidationException validationException)
+            {
+                errors = validationException.ErrorsDictionary;
+            }
+
+            return errors;
+        }
+    }
+}

@@ -1,0 +1,4 @@
+Scaffold-DbContext "Server=TC364\HEINHTETSQL;Database=JobPortalSystemDB;User ID=sa;Password=123@heinhtet;TrustServerCertificate=True" Microsoft.EntityFrameworkCore.SqlServer -OutputDir ..\JobPortalSystem.Domain\Entities -ContextDir Context -Context ApplicationDBContext -Force -Project JobPortalSystem.Infrastructure
+
+// Model First Approach
+Add-Migration CreateEmployeeWithRelatedTable -StartupProject JobPortalSystem.WebApp -OutputDir Persistence/Migrations

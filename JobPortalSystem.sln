@@ -1,0 +1,66 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11612.150 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{D7F27EE2-CC96-4A74-A528-F5AF33BA13B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobPortalSystem.Domain", "JobPortalSystem.Domain\JobPortalSystem.Domain.csproj", "{A9887BD7-C1FF-42ED-8661-D5125FA1539D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobPortalSystem.Application", "JobPortalSystem.Application\JobPortalSystem.Application.csproj", "{A82C7457-7F86-422D-8043-DAC37466CEF4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "External", "External", "{60C55C16-1646-474C-9908-548AD3EA5CB2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobPortalSystem.Infrastructure", "JobPortalSystem.Infrastructure\JobPortalSystem.Infrastructure.csproj", "{1CABDDEB-CB6A-4756-869D-040B62D1C757}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobPortalSystem.Presentation", "JobPortalSystem.Presentation\JobPortalSystem.Presentation.csproj", "{77B86B83-27F0-43BD-B439-12D2A0F3C783}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobPortalSystem.WebApp", "JobPortalSystem.WebApp\JobPortalSystem.WebApp.csproj", "{3F1696F1-B6E1-4778-BF91-F8DC639EFBFA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7D421056-D03E-4401-87E6-225AA2E168F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9887BD7-C1FF-42ED-8661-D5125FA1539D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9887BD7-C1FF-42ED-8661-D5125FA1539D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9887BD7-C1FF-42ED-8661-D5125FA1539D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9887BD7-C1FF-42ED-8661-D5125FA1539D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A82C7457-7F86-422D-8043-DAC37466CEF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A82C7457-7F86-422D-8043-DAC37466CEF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A82C7457-7F86-422D-8043-DAC37466CEF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A82C7457-7F86-422D-8043-DAC37466CEF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CABDDEB-CB6A-4756-869D-040B62D1C757}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CABDDEB-CB6A-4756-869D-040B62D1C757}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CABDDEB-CB6A-4756-869D-040B62D1C757}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CABDDEB-CB6A-4756-869D-040B62D1C757}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77B86B83-27F0-43BD-B439-12D2A0F3C783}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77B86B83-27F0-43BD-B439-12D2A0F3C783}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77B86B83-27F0-43BD-B439-12D2A0F3C783}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77B86B83-27F0-43BD-B439-12D2A0F3C783}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F1696F1-B6E1-4778-BF91-F8DC639EFBFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F1696F1-B6E1-4778-BF91-F8DC639EFBFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F1696F1-B6E1-4778-BF91-F8DC639EFBFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F1696F1-B6E1-4778-BF91-F8DC639EFBFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D7F27EE2-CC96-4A74-A528-F5AF33BA13B9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A9887BD7-C1FF-42ED-8661-D5125FA1539D} = {D7F27EE2-CC96-4A74-A528-F5AF33BA13B9}
+		{A82C7457-7F86-422D-8043-DAC37466CEF4} = {D7F27EE2-CC96-4A74-A528-F5AF33BA13B9}
+		{60C55C16-1646-474C-9908-548AD3EA5CB2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1CABDDEB-CB6A-4756-869D-040B62D1C757} = {60C55C16-1646-474C-9908-548AD3EA5CB2}
+		{77B86B83-27F0-43BD-B439-12D2A0F3C783} = {60C55C16-1646-474C-9908-548AD3EA5CB2}
+		{3F1696F1-B6E1-4778-BF91-F8DC639EFBFA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4907FDB6-0C18-47E1-97EB-7181EED0BDD2}
+	EndGlobalSection
+EndGlobal

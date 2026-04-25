@@ -1,0 +1,64 @@
+﻿@model List<JobViewModel>
+
+@{
+    ViewData["Title"] = "Jobs";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Jobs</h2>
+
+    <a class="btn btn-primary" asp-action="Create">
+        + Add Job
+    </a>
+</div>
+
+<table class="table table-hover align-middle">
+    <thead class="table-dark">
+        <tr>
+            <th>Title</th>
+            <th>Location</th>
+            <th>Status</th>
+            <th>Expiration</th>
+            <th style="width:120px;">Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var job in Model)
+        {
+            <tr>
+                <td>@job.Title</td>
+
+                <td>@job.Location</td>
+
+                <!-- Status Badge -->
+                <td>
+                    @if (job.Status == "Active")
+                    {
+                        <span class="badge bg-success">Active</span>
+                    }
+                    else if (job.Status == "Closed")
+                    {
+                        <span class="badge bg-secondary">Closed</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning text-dark">@job.Status</span>
+                    }
+                </td>
+
+                <td>
+                    @job.ExpirationDate.ToString("yyyy-MM-dd")
+                </td>
+
+                <!-- Actions -->
+                <td>
+                    <a asp-action="Edit" asp-route-id="@job.Id"
+                           class="btn btn-sm btn-warning">
+                        Edit
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
